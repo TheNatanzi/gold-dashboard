@@ -3236,7 +3236,7 @@ h1{font-size:clamp(26px,5vw,36px);letter-spacing:-.02em}
     <!-- Which build am I looking at? The builder replaces the marker below with the source
          commit + build time. If you can still read the words "dev copy", you are NOT on a
          published build — you are on the raw source file. -->
-    <span id="verStamp" class="tnum">version: 23ad27d · built 2026-11-25 19:03 UTC</span>
+    <span id="verStamp" class="tnum">version: 930fb00 · built 2026-12-04 19:26 UTC</span>
     <span id="builtStamp">—</span>
     <span id="dataSrc">data: seed values (connect Drive to go live)</span>
     <span>Rates · Card Database v2 · also watching: X Pay 3% · Robinhood 3%</span>
@@ -4508,7 +4508,7 @@ h1{font-size:clamp(26px,5vw,36px);letter-spacing:-.02em}
   const JSTORES = [
     /* ---- TIER 1 · closest, call these first ---- */
     {id:"antioch",     n:"Antioch",                     a:"2201 Verne Roberts Cir",    c:"Antioch",             z:"94509", p:"9257577130", mi:13.5, t:1, r:1},
-    {id:"vallejo",     n:"Vallejo",                     a:"198 Plaza Dr",              c:"Vallejo",             z:"94591", p:"7075536400", mi:19.4, t:1, r:2},
+    {id:"vallejo",     n:"Vallejo",                     a:"860 Admiral Callaghan Ln",  c:"Vallejo",             z:"94591", p:"7075536400", mi:19.4, t:1, r:2},
     {id:"richmond",    n:"Richmond",                    a:"4801 Central Ave",          c:"Richmond",            z:"94804", p:"5108982003", mi:15.4, t:1, r:3},
     {id:"pleasanton",  n:"Pleasanton",                  a:"7200 Johnson Dr",           c:"Pleasanton",          z:"94588", p:"9254754000", mi:15,   t:1, r:4},
     {id:"livermore",   n:"Livermore",                   a:"2800 Independence Dr",      c:"Livermore",           z:"94551", p:"9254436306", mi:17.8, t:1, r:5},
@@ -6106,25 +6106,25 @@ h1{font-size:clamp(26px,5vw,36px);letter-spacing:-.02em}
 
      DELETE THIS the moment 007 lands and the live feed takes over. */
   const WI_SNAP = {
-    at: "2026-11-20T11:01:50-08:00",
+    at: "2026-12-04T11:26:21-08:00",
     src: "costcogoldinventory.com",
     sku: "1943308",
     price: 4169.90,
     // Written by warehouse-inventory/daily_pull.py — see DAILY-PULL.md.
-    // 0 of the 45, keyed on the row carrying the SKU, never the store badge.
-    inStock: [],
-    // 40 of the 45. Stores whose rail rows were truncated were opened and
+    // 1 of the 45, keyed on the row carrying the SKU, never the store badge.
+    inStock: ["vallejo"],
+    // 39 of the 45. Stores whose rail rows were truncated were opened and
     // read from their own page this run, not carried forward.
-    soldOut: {antioch:"15d", brentwood:"15d", concord:"18d", danville:"15d",
-              fairfield:"15d", fostercity:"15d", fremont:"15d", hayward:"18d",
-              livermore:"15d", lodi:"15d", manteca:"15d", modesto:"15d",
-              mountainview:"15d", newark:"15d", novato:"15d", pleasanton:"15d",
-              ranchocordova:"1m", redwoodcity:"15d", richmond:"15d", riverbank:"14d",
-              saccalexpo:"2m", sacnatomas:"15d", sacstockton:"15d", sanleandro:"15d",
-              santaclara:"15d", santacruz:"27d", santarosa:"16d", sf:"15d",
-              sjalmaden:"15d", sjgreatoaks:"15d", sjne:"15d", sjsenter:"15d",
-              ssf:"15d", ssfairport:"15d", stockton:"15d", sunnyvale:"15d",
-              tracy:"22d", vacaville:"2m", vallejo:"15d", woodland:"15d"}
+    soldOut: {antioch:"29d", brentwood:"13d", concord:"1m", danville:"29d",
+              fairfield:"29d", fostercity:"29d", fremont:"13d", hayward:"1m",
+              livermore:"29d", lodi:"29d", manteca:"29d", modesto:"29d",
+              mountainview:"29d", newark:"29d", novato:"29d", pleasanton:"29d",
+              ranchocordova:"2m", redwoodcity:"29d", richmond:"13d", riverbank:"28d",
+              saccalexpo:"2m", sacnatomas:"29d", sacstockton:"29d", sanleandro:"29d",
+              santaclara:"29d", santacruz:"1m", santarosa:"1m", sf:"29d",
+              sjalmaden:"29d", sjgreatoaks:"29d", sjne:"29d", sjsenter:"29d",
+              ssf:"29d", ssfairport:"29d", stockton:"29d", sunnyvale:"29d",
+              tracy:"13d", vacaville:"2m", woodland:"29d"}
   };
 
   // Turn the snapshot into the same row shape wiRenderNow/wiRenderTable already
@@ -8883,7 +8883,7 @@ h1{font-size:clamp(26px,5vw,36px);letter-spacing:-.02em}
   var _gfhGeom = null;                                  // last drawn geometry, for the crosshair
   // Stamped by build-public.py at publish time (falls back to "dev" when the placeholder
   // survives, e.g. opening this fragment raw). Sent with every buyzone_history write.
-  var GFH_BUILD = "23ad27d 2026-11-25 19:03 UTC".indexOf("STAMP") >= 0 ? "dev" : "23ad27d 2026-11-25 19:03 UTC";
+  var GFH_BUILD = "930fb00 2026-12-04 19:26 UTC".indexOf("STAMP") >= 0 ? "dev" : "930fb00 2026-12-04 19:26 UTC";
   var _gfhOnline = null;                                // last gold_prices `online` row (Costco)
   var _gfhLast = null;                                  // last drawn {pts, capped}, so a price tick can redraw
   var _gfhOnlineHist = [];                              // online_history rows in the current window
